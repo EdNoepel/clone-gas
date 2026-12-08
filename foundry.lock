@@ -1,0 +1,14 @@
+{
+  "lib/clones-with-immutable-args": {
+    "tag": {
+      "name": "v2.0.2",
+      "rev": "72d4905a8661f19eed2eabb54a3e3cf6c707e9e9"
+    }
+  },
+  "lib/forge-std": {
+    "tag": {
+      "name": "v1.17.0",
+      "rev": "f3dae6e6ee381f25eb6a246f7da9b85c91a68219"
+    }
+  }
+}
